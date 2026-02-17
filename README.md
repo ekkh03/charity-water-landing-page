@@ -1,1 +1,1 @@
-# charity-water-landing-page
+# My landing page for charity: water
